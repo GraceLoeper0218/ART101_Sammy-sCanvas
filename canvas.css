@@ -62,7 +62,8 @@ button {
     height:50%;
 }
 #colortext {
-    align-items: center;
+    display: flex;
+    justify-content: center;
 }
 #sectionleft {
 display: block;
