@@ -66,6 +66,11 @@ button {
     justify-content: center;
     height: 20%;
 }
+#shapetext{
+     display: flex;
+    justify-content: center;
+    height: 20%; 
+}
 #sectionleft {
 display: block;
     width: 300px;
