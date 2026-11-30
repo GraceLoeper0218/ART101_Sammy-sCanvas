@@ -69,7 +69,7 @@ button {
 #shapetext{
      display: flex;
     justify-content: center;
-    height: 20%; 
+    height: 10%; 
 }
 #shapecontent{
     display: flex;
