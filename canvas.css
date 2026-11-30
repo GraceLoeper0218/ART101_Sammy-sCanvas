@@ -83,7 +83,7 @@ button {
     border: 3px solid #999;
     background: #e7e7e3;
     font-size: 24px;
-    padding: 30px;
+    padding: 50px;
 }
 #shape2 {
     border-color: #333;
@@ -92,7 +92,7 @@ button {
     color: white;
     width: 25px;
     height: 25px;
-    padding: 30px;
+    padding: 50px;
 }
 #sectionleft {
 display: block;
