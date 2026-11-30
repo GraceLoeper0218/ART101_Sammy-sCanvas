@@ -58,11 +58,12 @@ button {
     width: 350px;
 }
 #picker {
-    width: 40%;
+    width: 100%;
     height:50%;
 }
 #colortext {
     display: flex;
+    justify-content: center;
     height: 25%;
 }
 #sectionleft {
