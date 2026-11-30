@@ -1,3 +1,9 @@
+let currentColor = $("#picker").val();
+$("#picker").on("input", function(){
+    currentColor = this.value;
+});
+
+
 $("#canvas").click(function (event) {
     // Convert page coordinates to coordinates inside this area.
     let x = event.pageX - $("#canvas").offset().left;
@@ -8,4 +14,10 @@ $("#canvas").click(function (event) {
     mark.css("left", x);
     mark.css("top", y);
     $("#canvas").append(mark);
+});
+$("#clear").click(function (){
+    $("#canvas .mark").remove();
+});
+$("#undo").click(function (){
+    $("#canvas .mark").last().remove();
 });
