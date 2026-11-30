@@ -57,6 +57,10 @@ button {
     margin-top: -500px;
     width: 350px;
 }
+#picker {
+    width: 100px;
+    height:100px;
+}
 #sectionleft {
 display: block;
     width: 300px;
