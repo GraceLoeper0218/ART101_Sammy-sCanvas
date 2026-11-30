@@ -64,12 +64,12 @@ button {
 #colortext {
     display: flex;
     justify-content: center;
-    height: 20%;
+    height: 15%;
 }
 #shapetext{
      display: flex;
     justify-content: center;
-    height: 10%; 
+    height: 15%; 
 }
 #shapecontent{
     display: flex;
