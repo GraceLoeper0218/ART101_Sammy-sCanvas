@@ -62,9 +62,7 @@ button {
     height:50%;
 }
 #colortext {
-    margin-left: 450px;
-    margin-right: auto;
-    margin-top: -500px; 
+    align-items: center;
 }
 #sectionleft {
 display: block;
