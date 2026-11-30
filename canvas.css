@@ -86,7 +86,7 @@ button {
 }
 #shape2 {
     border-color: #333;
-    border-radius: 50%;
+    border-radius: 12px;
     background: #777;
     color: white;
 }
