@@ -64,7 +64,7 @@ button {
 #colortext {
     display: flex;
     justify-content: center;
-    height: 30%;
+    height: 30px;
 }
 #sectionleft {
 display: block;
