@@ -1,30 +1,39 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
- <link rel="stylesheet" href="canvas.css">
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script src="canvas.js" defer></script>
+  <link rel="stylesheet" href="canvas.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="canvas.js" defer></script>
   <title>ART101 final project</title>
 </head>
+
 <body>
-<div>
-  <div id="banner"> <h1>Sammy's Canvas</h1> </div>
-  <div id ="content"> 
-   <div id= "sectionleft"> 
-    <div id="colortext"> <h2>Color Picker</h2> </div>
-    <input type="color" id="picker" value="#ffffff">
-   </div>
-    <div id="canvas"></div> 
-   <div id= "sectionright">
-    <button id="clear"> CLEAR </button>
-    <button id="save"> SAVE </button>
-    <button id="undo"> UNDO </button>
+  <div>
+    <div id="banner">
+      <h1>Sammy's Canvas</h1>
+    </div>
+    <div id="content">
+      <div id="sectionleft">
+        <div id="colortext">
+          <h2>Color Picker</h2>
+        </div>
+        <input type="color" id="picker" value="#ffffff">
+            <div id="shapetext"> <h2>Shape Selector</h2> </div>
+
+      </div>
+      <div id="canvas"></div>
+      <div id="sectionright">
+        <button id="clear"> CLEAR </button>
+        <button id="save"> SAVE </button>
+        <button id="undo"> UNDO </button>
+      </div>
+    </div>
   </div>
+  <div id="easel">
+    <img src="images/easel.png">
   </div>
-</div>
-<div id="easel">
-<img src="images/easel.png">
-</div>
 </body>
+
 </html>
