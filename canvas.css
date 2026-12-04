@@ -27,19 +27,22 @@ button {
  width: 100%;
  height: 50px;
  margin: 25px;
+ justify-content: center;
 }
 #save {
 display: block;
 width: 100%;
  height: 50px;
  margin: 25px;
- 
+  justify-content: center;
+
 }
 #undo {
  display: block;
  width: 100%;
   height: 50px;
  margin: 25px;
+ justify-content: center;
 
 }
 .controls { 
