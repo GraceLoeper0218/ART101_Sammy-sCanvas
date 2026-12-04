@@ -23,7 +23,8 @@ button {
     cursor: pointer;  
 }
 #clear {
- display: block
+ display: block;
+ width: 100%;
 }
 #save {
 display: block
