@@ -25,14 +25,19 @@ button {
 #clear {
  display: block;
  width: 100%;
+ height: 50px
 }
 #save {
 display: block;
 width: 100%;
+ height: 50px
+
 }
 #undo {
  display: block;
  width: 100%;
+  height: 50px
+
 }
 .controls { 
     display: flex; 
