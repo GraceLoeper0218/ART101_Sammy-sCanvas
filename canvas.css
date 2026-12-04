@@ -26,23 +26,21 @@ button {
  display: block;
  width: 100%;
  height: 50px;
- margin: 20px;
- margin: 0 auto;
+ margin: 40px;
 }
 #save {
 display: block;
 width: 100%;
  height: 50px;
- margin: 20px;
- margin: 0 auto;
-
+ margin: 40px;
+ 
 }
 #undo {
  display: block;
  width: 100%;
   height: 50px;
- margin: 20px;
-margin: 0 auto;
+ margin: 40px;
+
 }
 .controls { 
     display: flex; 
