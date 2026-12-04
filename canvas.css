@@ -56,6 +56,7 @@ button {
     margin-right: auto;
     margin-top: -500px;
     width: 350px;
+    pointer-events: none;
 }
 #picker {
     width: 100%;
