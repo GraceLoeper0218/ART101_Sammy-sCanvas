@@ -22,6 +22,15 @@ button {
     font: inherit; 
     cursor: pointer;  
 }
+#clear {
+ display: block
+}
+#save {
+display: block
+}
+#undo {
+ display: block
+}
 .controls { 
     display: flex; 
     flex-wrap: wrap; 
@@ -92,6 +101,9 @@ button {
     width: 25px;
     height: 25px;
     padding: 50px;
+}
+#shape3 {
+    width: 25px
 }
 #sectionleft {
 display: block;
