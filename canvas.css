@@ -27,10 +27,12 @@ button {
  width: 100%;
 }
 #save {
-display: block
+display: block;
+width: 100%;
 }
 #undo {
- display: block
+ display: block;
+ width: 100%;
 }
 .controls { 
     display: flex; 
