@@ -1,7 +1,8 @@
 HTML {background-color: skyblue;}
 
 #banner{
-height: 10%; 
+height: 10px; 
+width: 100%;
 }
 body {
     background-image: url("images/background.jpg");
@@ -10,7 +11,7 @@ body {
 
 }
 
-.banner img {
+#bannerimg {
   max-width: 100%;
   height: auto;
   display: block;
