@@ -14,6 +14,9 @@ $("#canvas").click(function (event) {
     mark.css("left", x);
     mark.css("top", y);
     mark.css("background", currentColor);
+    if (currentShape === "square"){
+    mark.css("border-radius","0");
+}
     $("#canvas").append(mark);
 });
 $("#clear").click(function (){
@@ -25,6 +28,6 @@ $("#undo").click(function (){
 let currentShape = "circle";
 $("#shape1").click(function(){ currentShape = "square";});
 $("#shape2").click(function(){ currentShape = "circle";});
-if (currentShape === "square"){
-    mark.css("border-radius","0");
-}
+html2canvas(document.querySelector("#capture")).then(canvas => {
+    document.body.appendChild(canvas)
+});
