@@ -3,11 +3,13 @@ body {
     background-image: url("images/background.jpg");
 
 }
-h1 {
-    background-color: rgba(255, 217, 0, 0.422); 
-   
-}
 
+.site-header img {
+  width: 10%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
 
 
 #button { 
