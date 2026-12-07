@@ -31,4 +31,3 @@ $("#shape2").click(function(){ currentShape = "circle";});
 html2canvas(document.querySelector("#capture")).then(canvas => {
     document.body.appendChild(canvas)
 });
-
