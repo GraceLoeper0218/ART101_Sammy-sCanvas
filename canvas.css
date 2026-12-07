@@ -2,6 +2,7 @@ HTML {background-color: skyblue;}
 
 #banner{
 height: 20%; 
+width: 100%; 
 }
 body {
     background-image: url("images/background.jpg");
