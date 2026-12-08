@@ -18,10 +18,10 @@ body {
   margin: 0 auto;
 }
 
-#banner-img {
+#banner img {
     width: 100%;
     height: auto;
-    display: auto;
+    display: block;
 
 }
 
