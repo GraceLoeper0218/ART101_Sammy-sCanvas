@@ -130,6 +130,7 @@ display: block;
     background-repeat: no-repeat;
     background-position: center;
     justify-content: center;
+    align-items: center;
 }
 #sectionright {
 display: flex;
