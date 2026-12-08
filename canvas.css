@@ -13,14 +13,14 @@ body {
 
 .banner-img {
   max-width: 100%;
-  height: auto;
+  height: 100%;
   display: block;
   margin: 0 auto;
 }
 
 #banner img {
     width: 100%;
-    height: auto;
+    height: 100%;
     display: block;
 
 }
