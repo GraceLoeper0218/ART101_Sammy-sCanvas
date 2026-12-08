@@ -104,6 +104,7 @@ body {
     border: none;
     background: transparent;
     cursor: pointer;
+    display: block; 
 }
 
 .img-button img {
