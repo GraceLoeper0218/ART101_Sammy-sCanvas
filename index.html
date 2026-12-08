@@ -4,6 +4,7 @@
 <head>
   <meta charset="utf-8">
   <link rel="stylesheet" href="canvas.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
   <script src="canvas.js" defer></script>
   <title>ART101 final project</title>
@@ -12,7 +13,6 @@
 <body>
   <div id="banner">
     <img src="images/bannerimg.PNG" id ="banner-img"></div>
-  <div>
     <div id="content">
       <div id="sectionleft">
         <div id="colortext">
@@ -24,9 +24,15 @@
                <button id="shape1"></button>
                <button id="shape2"></button>
             </div>
+          
 
       </div>
+      <div id="center">
       <div id="canvas"></div>
+      <div id="easel">
+    <img src="images/easel.png">
+  </div>
+</div>
       <div id="sectionright">
         <button type="button" class="img-button" id="clear"> <img src="images/clearbutton.PNG"> </button>
                 <button type="button" class="img-button" id="undo"> <img src="images/undobutton.PNG"> </button>
@@ -36,9 +42,7 @@
       </div>
     </div>
   </div>
-  <div id="easel">
-    <img src="images/easel.png">
-  </div>
+  
 </body>
 
 </html>

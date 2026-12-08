@@ -1,4 +1,5 @@
 let currentColor = $("#picker").val();
+let currentShape = "circle";
 $("#picker").on("input", function(){
     currentColor = this.value;
 });
@@ -25,9 +26,17 @@ $("#clear").click(function (){
 $("#undo").click(function (){
     $("#canvas .mark").last().remove();
 });
-let currentShape = "circle";
+
 $("#shape1").click(function(){ currentShape = "square";});
 $("#shape2").click(function(){ currentShape = "circle";});
-html2canvas(document.querySelector("#capture")).then(canvas => {
-    document.body.appendChild(canvas)
+$("#save").click(function(){
+    html2canvas(document.querySelector("#canvas"),{
+        backgroundColor: "#f7f7f5",
+        scale: 2
+    }).then(function(canvas){
+        let link = document.createElement("a");
+        link.download = "my-art.png";
+        link.href = canvas.toDataURL("image/png");
+        link.click();
+    });
 });

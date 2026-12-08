@@ -1,13 +1,18 @@
-HTML {background-color: skyblue;}
+HTML {
+    background-color: skyblue;
+    background-image: url("images/background.webp");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100%;
+}
 
 body {
-    background-image: url("images/background.jpg");
-    background-repeat: no-repeat;
-    background-size: cover
-
+    margin: 0;
 }
 #banner{
-width: 100%; 
+width:100%;
+height: 150px;
 }
 
 
@@ -20,7 +25,15 @@ width: 100%;
   max-height: 150px;
 }
 
-
+#content {
+    flex-wrap: wrap; 
+    justify-content: center;
+  align-items: center;
+     display: flex;
+      background-color: rgba(216, 243, 44, 0);
+    padding: 30px;
+    padding: 30px;
+}
 #button { 
     width: 10px;
     height: auto;
@@ -32,41 +45,20 @@ width: 100%;
     gap: 10px;
  }
 #canvas { 
-    position: relative;
-    display: inline-block;
+    position: absolute;
+    transform: translateY(+60px);
     width: 300px;
     height: 350px; 
-    margin-top: 24px;
     background: #f7f7f5;
     outline: 1px solid #aaa; 
     overflow: hidden;
     padding: 0;
-    right: 50px; 
     box-sizing: border-box;
+
      }
-#content {
-     justify-content: center;
-  align-items: center;
-     display: flex;
-     height: 500px;
-      background-color: rgba(216, 243, 44, 0);
-    padding: 30px;
-    border-radius: 0px;
-    position: relative;
-}
-#easel {
-    display: block;
-    margin-left: 450px;
-    margin-right: auto;
-    margin-top: -500px;
-    width: 350px;
-    pointer-events: none;
-}
-#picker {
-    width: 80%;
-    height:40%;
-    content: center;
-}
+
+
+
 #colortext {
     display: flex;
     justify-content: center;
@@ -80,42 +72,19 @@ width: 100%;
 #shapecontent{
     display: flex;
 }
-#shape1 {
-    width: 70px;
-    height: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+#shape1,
+#shape2 {
+    width: 80px;
+    height: 80px;
+   padding: 0;
     border: 3px solid #999;
     background: #e7e7e3;
     font-size: 24px;
-    padding: 50px;
-}
-#shape2 {
-    border-color: #333;
-    border-radius: 50%;
-    color: white;
-    width: 25px;
-    height: 25px;
-    padding: 50px;
-}
-.img-button {
-    flex: 0 0 auto;
-    width: 70px;
-    padding: 0;
-    border: none;
-    background: transparent;
     cursor: pointer;
-    display: block; 
 }
-
-.img-button img {
-    width: 100%;
-    height: 100%;
-    display: block; 
-    object-fit: contain;
+#shape2{
+    border-radius: 50%;
 }
-
 #sectionleft {
 display: block;
     width: 300px;
@@ -129,6 +98,50 @@ display: block;
     background-size: 100% 100%;
     background-repeat: no-repeat;
     background-position: center;
+}
+#picker {
+   display: block;
+    width: 80%;
+    height:120px;
+    margin: 0 auto;
+    cursor: pointer;
+}
+.img-button {
+    flex: 0 0 auto;
+    width: 70px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    display: block; 
+}
+#easel {
+   
+   inset: 0;
+   pointer-events: none;
+}
+#easel img{
+    width: 140%;
+    height: 180%;
+    object-fit: contain;
+    
+     transform: translate(-75px, -40px);
+    
+   
+   
+}
+
+.img-button img {
+    width: 100%;
+    height: 100%;
+    display: block; 
+    object-fit: contain;
+}
+
+#center {
+    position: relative;
+    width: 350px;
+    height: 500px;
 }
 #sectionright {
 display: flex;
