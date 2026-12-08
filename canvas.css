@@ -97,6 +97,22 @@ body {
     height: 25px;
     padding: 50px;
 }
+.img-button {
+    width: 20%;
+    height: auto;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.img-button img {
+    width: 100%;
+    height: 100%;
+    display: block; 
+    object-fit: contain;
+}
+
 #sectionleft {
 display: block;
     width: 300px;
