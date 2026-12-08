@@ -3,6 +3,7 @@ HTML {background-color: skyblue;}
 #banner{
 height: 500px; 
 width: 100%; 
+justify-content: center;
 }
 body {
     background-image: url("images/background.jpg");
