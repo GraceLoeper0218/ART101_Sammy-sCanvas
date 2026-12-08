@@ -1,7 +1,5 @@
 HTML {background-color: skyblue;}
 
-<<<<<<< HEAD
-=======
 #banner{
 height: 350px; 
 width: 100%; 
@@ -9,7 +7,6 @@ justify-content: center;
 align-items: center;
 
 }
->>>>>>> 93dc8df7f792abd3bd7fb4d9d147dbd865add8cd
 body {
     background-image: url("images/background.jpg");
     background-repeat: no-repeat;
@@ -22,19 +19,11 @@ width: 100%;
 
 
 #banner-img {
-<<<<<<< HEAD
-  display: block;
-  margin: 0 auto;
-  max-width: 100%;
-  height: auto;
-  max-height: 150px;
-=======
     width: 70%;
     height: 300px;
     display: flex;
     margin: 350px; 
 
->>>>>>> 93dc8df7f792abd3bd7fb4d9d147dbd865add8cd
 }
 
 
