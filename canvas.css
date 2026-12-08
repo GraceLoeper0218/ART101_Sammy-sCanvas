@@ -80,6 +80,22 @@ height: 150px;
     border: 3px solid #999;
     background: #e7e7e3;
     font-size: 24px;
+    padding: 50px;
+}
+#shape2 {
+    border-color: #333;
+    border-radius: 50%;
+    color: white;
+    width: 25px;
+    height: 25px;
+    padding: 50px;
+}
+.img-button {
+    flex: 0 0 auto;
+    width: 80px;
+    padding: 0;
+    border: none;
+    background: transparent;
     cursor: pointer;
 }
 #shape2{
@@ -98,6 +114,8 @@ display: block;
     background-size: 100% 100%;
     background-repeat: no-repeat;
     background-position: center;
+    justify-content: center;
+    align-items: center;
 }
 #picker {
    display: block;
