@@ -1,13 +1,8 @@
 HTML {background-color: skyblue;}
 
 #banner{
-<<<<<<< HEAD
-height: 20%; 
-width: 100%; 
-=======
 height: 20px; 
 width: 20px; 
->>>>>>> 0808fc04a0b6fd10b618d963f712008f5413a41f
 }
 body {
     background-image: url("images/background.jpg");
