@@ -18,6 +18,13 @@ body {
   margin: 0 auto;
 }
 
+#banner img {
+    width: 100%;
+    height: auto;
+    display: auto;
+
+}
+
 
 #button { 
     width: 10px;
