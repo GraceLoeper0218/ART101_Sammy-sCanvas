@@ -4,6 +4,8 @@ HTML {background-color: skyblue;}
 height: 500px; 
 width: 100%; 
 justify-content: center;
+align-items: center;
+
 }
 body {
     background-image: url("images/background.jpg");
